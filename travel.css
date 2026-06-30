@@ -1,0 +1,115 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+header{
+    background:#0d6efd;
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 60px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+}
+
+nav a:hover{
+    text-decoration:underline;
+}
+
+.banner{
+    height:500px;
+    background:url("https://picsum.photos/1200/700?travel") center/cover;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.overlay{
+    background:rgba(0,0,0,.5);
+    color:white;
+    text-align:center;
+    padding:40px;
+    border-radius:10px;
+    width:650px;
+}
+
+.overlay h1{
+    font-size:42px;
+    margin-bottom:20px;
+}
+
+.overlay p{
+    line-height:28px;
+    margin-bottom:25px;
+}
+
+button{
+    padding:12px 30px;
+    border:none;
+    background:#ffc107;
+    color:black;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#ff9800;
+}
+
+.places{
+    width:90%;
+    margin:60px auto;
+    text-align:center;
+}
+
+.places h2{
+    margin-bottom:35px;
+}
+
+.cards{
+    display:flex;
+    justify-content:center;
+    gap:25px;
+    flex-wrap:wrap;
+}
+
+.card{
+    width:300px;
+    background:white;
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:0 5px 12px rgba(0,0,0,.15);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:scale(1.05);
+}
+
+.card img{
+    width:100%;
+}
+
+.card h3{
+    margin:15px 0 10px;
+}
+
+.card p{
+    padding:0 15px 20px;
+    color:#555;
+}
+
+footer{
+    background:#0d6efd;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
