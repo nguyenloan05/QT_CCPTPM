@@ -1,0 +1,358 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Linh's Cute Shop - Cửa Hàng Online</title>
+    <link rel="stylesheet" href="shop.css" />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav class="navbar">
+      <div class="nav-container">
+        <div class="logo">
+          <span class="logo-icon">🛍️</span>
+          <span class="logo-text">Linh's Shop</span>
+        </div>
+        <ul class="nav-links">
+          <li><a href="#home">Trang Chủ</a></li>
+          <li><a href="#products">Sản Phẩm</a></li>
+          <li><a href="#reviews">Đánh Giá</a></li>
+          <li><a href="#contact">Liên Hệ</a></li>
+        </ul>
+        <div class="cart-icon">🛒 <span class="cart-count">0</span></div>
+      </div>
+    </nav>
+
+    <!-- Banner -->
+    <section class="banner" id="home">
+      <div class="banner-content">
+        <h1>🌟 Chào Mừng Đến Linh's Shop 🌟</h1>
+        <p>Khám phá những sản phẩm dễ thương và chất lượng cao</p>
+        <button class="cta-btn" onclick="scrollToProducts()">
+          Mua Sắm Ngay →
+        </button>
+      </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products" id="products">
+      <h2 class="section-title">✨ Sản Phẩm Nổi Bật</h2>
+
+      <div class="filter-bar">
+        <button class="filter-btn active" onclick="filterProducts('all')">
+          Tất Cả
+        </button>
+        <button class="filter-btn" onclick="filterProducts('cute')">
+          Dễ Thương
+        </button>
+        <button class="filter-btn" onclick="filterProducts('trendy')">
+          Xu Hướng
+        </button>
+        <button class="filter-btn" onclick="filterProducts('sale')">
+          Khuyến Mãi
+        </button>
+      </div>
+
+      <div class="products-grid">
+        <!-- Product 1 -->
+        <div class="product-card" data-category="cute">
+          <div class="product-image">🧸</div>
+          <div class="product-badge">⭐ Yêu Thích</div>
+          <h3>Gấu Bông Dễ Thương</h3>
+          <p class="product-desc">Mềm mại, ôm cực thoải mái</p>
+          <div class="product-price">
+            <span class="price">89.000₫</span>
+            <span class="original-price">120.000₫</span>
+          </div>
+          <button class="add-btn" onclick="addToCart('Gấu Bông', 89000)">
+            Thêm Vào Giỏ 💖
+          </button>
+        </div>
+
+        <!-- Product 2 -->
+        <div class="product-card" data-category="cute">
+          <div class="product-image">💕</div>
+          <div class="product-badge">🔥 Bán Chạy</div>
+          <h3>Gối Hình Trái Tim</h3>
+          <p class="product-desc">Màu hồng pastel xinh xắn</p>
+          <div class="product-price">
+            <span class="price">79.000₫</span>
+            <span class="original-price">110.000₫</span>
+          </div>
+          <button class="add-btn" onclick="addToCart('Gối Trái Tim', 79000)">
+            Thêm Vào Giỏ 💖
+          </button>
+        </div>
+
+        <!-- Product 3 -->
+        <div class="product-card" data-category="trendy">
+          <div class="product-image">👜</div>
+          <div class="product-badge">✨ Mới</div>
+          <h3>Túi Xách Mini</h3>
+          <p class="product-desc">Phong cách Hàn Quốc hiện đại</p>
+          <div class="product-price">
+            <span class="price">199.000₫</span>
+            <span class="original-price">280.000₫</span>
+          </div>
+          <button class="add-btn" onclick="addToCart('Túi Xách Mini', 199000)">
+            Thêm Vào Giỏ 💖
+          </button>
+        </div>
+
+        <!-- Product 4 -->
+        <div class="product-card" data-category="sale">
+          <div class="product-image">🎀</div>
+          <div class="product-badge">🎉 Giảm 40%</div>
+          <h3>Nơ Tóc Dễ Thương</h3>
+          <p class="product-desc">Set 5 cái với nhiều màu</p>
+          <div class="product-price">
+            <span class="price">59.000₫</span>
+            <span class="original-price">99.000₫</span>
+          </div>
+          <button class="add-btn" onclick="addToCart('Nơ Tóc', 59000)">
+            Thêm Vào Giỏ 💖
+          </button>
+        </div>
+
+        <!-- Product 5 -->
+        <div class="product-card" data-category="cute">
+          <div class="product-image">🧦</div>
+          <div class="product-badge">☀️ Mùa Hè</div>
+          <h3>Tất Dễ Thương</h3>
+          <p class="product-desc">Cotton thoáng mát, họa tiết hạnh phúc</p>
+          <div class="product-price">
+            <span class="price">35.000₫</span>
+            <span class="original-price">50.000₫</span>
+          </div>
+          <button class="add-btn" onclick="addToCart('Tất Dễ Thương', 35000)">
+            Thêm Vào Giỏ 💖
+          </button>
+        </div>
+
+        <!-- Product 6 -->
+        <div class="product-card" data-category="trendy">
+          <div class="product-image">📱</div>
+          <div class="product-badge">💫 Hot</div>
+          <h3>Ốp Lưng Điện Thoại</h3>
+          <p class="product-desc">Thiết kế độc đáo, chất lượng cao</p>
+          <div class="product-price">
+            <span class="price">129.000₫</span>
+            <span class="original-price">180.000₫</span>
+          </div>
+          <button class="add-btn" onclick="addToCart('Ốp Điện Thoại', 129000)">
+            Thêm Vào Giỏ 💖
+          </button>
+        </div>
+
+        <!-- Product 7 -->
+        <div class="product-card" data-category="cute">
+          <div class="product-image">💄</div>
+          <div class="product-badge">✨ Premium</div>
+          <h3>Bộ Mỹ Phẩm</h3>
+          <p class="product-desc">Tự nhiên, an toàn cho da</p>
+          <div class="product-price">
+            <span class="price">259.000₫</span>
+            <span class="original-price">380.000₫</span>
+          </div>
+          <button class="add-btn" onclick="addToCart('Bộ Mỹ Phẩm', 259000)">
+            Thêm Vào Giỏ 💖
+          </button>
+        </div>
+
+        <!-- Product 8 -->
+        <div class="product-card" data-category="sale">
+          <div class="product-image">☕</div>
+          <div class="product-badge">🎁 Flash Sale</div>
+          <h3>Cốc Giữ Nhiệt</h3>
+          <p class="product-desc">Giữ nóng/lạnh 8 tiếng</p>
+          <div class="product-price">
+            <span class="price">149.000₫</span>
+            <span class="original-price">220.000₫</span>
+          </div>
+          <button class="add-btn" onclick="addToCart('Cốc Giữ Nhiệt', 149000)">
+            Thêm Vào Giỏ 💖
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="reviews" id="reviews">
+      <h2 class="section-title">💬 Đánh Giá Từ Khách Hàng</h2>
+
+      <div class="reviews-grid">
+        <div class="review-card">
+          <div class="stars">⭐⭐⭐⭐⭐</div>
+          <p class="review-text">
+            "Sản phẩm đúng như hình, chất lượng tuyệt vời! Tôi rất hài lòng."
+          </p>
+          <div class="reviewer">
+            <div class="avatar">👧</div>
+            <div>
+              <p class="name">Linh Nữ</p>
+              <p class="date">2 ngày trước</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="review-card">
+          <div class="stars">⭐⭐⭐⭐⭐</div>
+          <p class="review-text">
+            "Giao hàng nhanh, đóng gói cẩn thận. Sẽ mua lại lần nữa!"
+          </p>
+          <div class="reviewer">
+            <div class="avatar">👩</div>
+            <div>
+              <p class="name">Mỹ Tâm</p>
+              <p class="date">1 tuần trước</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="review-card">
+          <div class="stars">⭐⭐⭐⭐⭐</div>
+          <p class="review-text">
+            "Giá cả hợp lý, sản phẩm xinh xắn, chủ shop thân thiện. 10/10!"
+          </p>
+          <div class="reviewer">
+            <div class="avatar">👱‍♀️</div>
+            <div>
+              <p class="name">Hoa Cúc</p>
+              <p class="date">2 tuần trước</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="review-card">
+          <div class="stars">⭐⭐⭐⭐⭐</div>
+          <p class="review-text">
+            "Shop rất chuyên nghiệp, hỗ trợ tận tình. Cảm ơn Linh rất nhiều!"
+          </p>
+          <div class="reviewer">
+            <div class="avatar">👧‍🦰</div>
+            <div>
+              <p class="name">Bảo Nhi</p>
+              <p class="date">3 tuần trước</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="review-card">
+          <div class="stars">⭐⭐⭐⭐⭐</div>
+          <p class="review-text">
+            "Yêu thích tất cả sản phẩm! Shop có nhiều đồ xinh quá."
+          </p>
+          <div class="reviewer">
+            <div class="avatar">🧒</div>
+            <div>
+              <p class="name">Vy Kiều</p>
+              <p class="date">1 tháng trước</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="review-card">
+          <div class="stars">⭐⭐⭐⭐⭐</div>
+          <p class="review-text">
+            "Tìm được shop này là may mắn! Còn quay lại nhiều lần nữa."
+          </p>
+          <div class="reviewer">
+            <div class="avatar">👩‍🦱</div>
+            <div>
+              <p class="name">Thanh Hương</p>
+              <p class="date">1 tháng trước</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+      <h2 class="section-title">📞 Liên Hệ Chúng Tôi</h2>
+
+      <div class="contact-wrapper">
+        <div class="contact-form">
+          <form onsubmit="handleFormSubmit(event)">
+            <input type="text" placeholder="Tên của bạn" required />
+            <input type="email" placeholder="Email" required />
+            <input type="tel" placeholder="Số điện thoại" required />
+            <textarea
+              placeholder="Tin nhắn của bạn"
+              rows="5"
+              required
+            ></textarea>
+            <button type="submit" class="submit-btn">Gửi Tin Nhắn 💌</button>
+          </form>
+        </div>
+
+        <div class="contact-info">
+          <div class="info-item">
+            <span class="info-icon">📍</span>
+            <div>
+              <h4>Địa Chỉ</h4>
+              <p>123 Đường ABC, Thành Phố XYZ</p>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <span class="info-icon">📱</span>
+            <div>
+              <h4>Điện Thoại</h4>
+              <p>0123 456 789</p>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <span class="info-icon">✉️</span>
+            <div>
+              <h4>Email</h4>
+              <p>hello@linhshop.com</p>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <span class="info-icon">🕐</span>
+            <div>
+              <h4>Giờ Làm Việc</h4>
+              <p>9:00 - 21:00 Hàng Ngày</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer-content">
+        <div class="footer-col">
+          <h4>Về Linh's Shop</h4>
+          <p>Nơi bạn tìm thấy những sản phẩm dễ thương và chất lượng cao.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Thông Tin Hữu Ích</h4>
+          <ul>
+            <li><a href="#">Chính Sách Bảo Hành</a></li>
+            <li><a href="#">Chính Sách Hoàn Trả</a></li>
+            <li><a href="#">Hướng Dẫn Mua Hàng</a></li>
+            <li><a href="#">FAQ</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Kết Nối Với Tôi</h4>
+          <div class="social-links">
+            <a href="#">Facebook 📘</a>
+            <a href="#">Instagram 📸</a>
+            <a href="#">TikTok 🎵</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2024 Linh's Shop - Tất cả quyền được bảo lưu 💕</p>
+      </div>
+    </footer>
+
+    <script src="shop.js"></script>
+  </body>
+</html>

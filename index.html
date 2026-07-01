@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Giao Diện Dễ Thương 💕</title>
+    <link rel="stylesheet" href="index.css" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="header">
+      <div class="header-content">
+        <h1>✨ Chào Bạn! ✨</h1>
+        <p class="subtitle">Đây là giao diện dễ thương của bạn</p>
+      </div>
+    </header>
+
+    <!-- Main Container -->
+    <main class="container">
+      <!-- Welcome Card -->
+      <div class="card welcome-card">
+        <div class="icon">👋</div>
+        <h2>Chào Mừng Bạn!</h2>
+        <p>
+          Chúng tôi rất vui được gặp bạn. Hãy khám phá giao diện dễ thương này!
+        </p>
+      </div>
+
+      <!-- Features Section -->
+      <section class="features">
+        <h2 class="section-title">✨ Tính Năng Đặc Biệt</h2>
+
+        <div class="cards-grid">
+          <div class="card feature-card">
+            <div class="icon">🎨</div>
+            <h3>Giao Diện Đẹp</h3>
+            <p>Thiết kế hiện đại và tươi sáng</p>
+          </div>
+
+          <div class="card feature-card">
+            <div class="icon">💖</div>
+            <h3>Dễ Thương</h3>
+            <p>Màu sắc và kiểu dáng sinh động</p>
+          </div>
+
+          <div class="card feature-card">
+            <div class="icon">⚡</div>
+            <h3>Nhanh Chóng</h3>
+            <p>Tải nhanh và hoạt động mượt mà</p>
+          </div>
+
+          <div class="card feature-card">
+            <div class="icon">📱</div>
+            <h3>Responsive</h3>
+            <p>Hoạt động trên mọi thiết bị</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Interaction Section -->
+      <section class="interaction">
+        <h2 class="section-title">💌 Hãy Tương Tác Với Tôi</h2>
+
+        <div class="button-group">
+          <button class="btn btn-primary" onclick="showMessage()">
+            💖 Bấm Tôi Nào
+          </button>
+          <button class="btn btn-secondary" onclick="changeBackground()">
+            🎨 Đổi Màu Nền
+          </button>
+          <button class="btn btn-tertiary" onclick="showLove()">
+            ❤️ Gửi Yêu Thương
+          </button>
+        </div>
+      </section>
+
+      <!-- Footer Card -->
+      <div class="card footer-card">
+        <h3>🌟 Cảm ơn bạn đã ghé thăm! 🌟</h3>
+        <p>Mong bạn thích giao diện này 💕</p>
+      </div>
+    </main>
+
+    <script>
+      function showMessage() {
+        alert(
+          "Chào bạn! 😊\n\nCảm ơn bạn đã bấm nút này. Bạn thật tuyệt vời! 💕",
+        );
+      }
+
+      function changeBackground() {
+        const colors = ["#ffeaa7", "#fab1a0", "#a8edea", "#fed7aa", "#dfe6e9"];
+        const randomColor = colors[Math.floor(Math.random() * colors.length)];
+        document.body.style.background = randomColor;
+
+        setTimeout(() => {
+          document.body.style.background = "";
+        }, 3000);
+      }
+
+      function showLove() {
+        alert("💕 Tôi cũng yêu bạn! 💕\n\nBạn là người tuyệt vời! 🌟");
+      }
+    </script>
+  </body>
+</html>
