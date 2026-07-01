@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đăng ký - Hệ thống Quản lý Thư viện UTT</title>
+    <!-- Trỏ đường dẫn đến file css đăng ký riêng biệt -->
+    <link rel="stylesheet" href="css/dangky.css">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>THƯ VIỆN UTT</h1>
+            <p>Đăng ký tài khoản Sinh viên mới</p>
+        </header>
+
+        <div class="register-wrapper">
+            <h2>Thông tin đăng ký</h2>
+            <form action="register_process.php" method="POST">
+                <input type="hidden" name="role" value="1">
+
+                <div class="input-group">
+                    <label for="reg_user">Mã sinh viên (Tên đăng nhập)</label>
+                    <input type="text" id="reg_user" name="username" required placeholder="Nhập mã SV của bạn...">
+                </div>
+                <div class="input-group">
+                    <label for="reg_fullname">Họ và tên</label>
+                    <input type="text" id="reg_fullname" name="fullname" required placeholder="Nhập đầy đủ họ tên...">
+                </div>
+                <div class="input-group">
+                    <label for="reg_pass">Mật khẩu</label>
+                    <input type="password" id="reg_pass" name="password" required placeholder="Tạo mật khẩu...">
+                </div>
+                <div class="input-group">
+                    <label for="reg_pass_confirm">Xác nhận mật khẩu</label>
+                    <input type="password" id="reg_pass_confirm" name="password_confirm" required
+                        placeholder="Nhập lại mật khẩu vừa tạo...">
+                </div>
+
+                <button type="submit" class="btn-register">Tạo tài khoản</button>
+
+                <div class="auth-switch">
+                    <p>Đã có tài khoản? <a href="giaodien.html">Quay lại đăng nhập</a></p>
+                </div>
+            </form>
+        </div>
+
+    </div>
+</body>
+
+</html>
