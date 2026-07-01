@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trang Độc Giả - Thư viện UTT</title>
+    <link rel="stylesheet" href="css/khach.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="nav-brand">THƯ VIỆN UTT</div>
+        <div class="nav-user">
+            <span>Xin chào, Khách!</span>
+            <a href="giaodien.html" class="btn-logout">Hãy đăng nhập</a>
+        </div>
+    </nav>
+
+    <div class="main-container">
+        <aside class="sidebar">
+            <ul>
+                <li class="active"><a href="#">Tra cứu sách</a></li>
+                <li><a href="#">Sách được mượn nhiều</a></li>
+                <li><a href="#">Loại sách</a></li>
+            </ul>
+        </aside>
+
+        <main class="content">
+            <h2>Danh sách tài liệu thư viện</h2>
+
+            <div class="search-bar">
+                <input type="text" placeholder="Nhập tên sách, tác giả hoặc thể loại...">
+                <button class="btn-search">Tìm kiếm</button>
+            </div>
+
+            <div class="book-grid">
+                <div class="book-card">
+                    <div class="book-cover">Hình ảnh bìa sách</div>
+                    <h3>Giáo trình C++ và Lập trình Hướng đối tượng</h3>
+                    <p>Tác giả: Phạm Văn Ất</p>
+                    <p>Thể loại: Lập trình</p>
+                    <p style="color: #28a745; font-weight: bold;">Số lượng còn: 5</p>
+                    <button class="btn-borrow">Đăng ký mượn</button>
+                </div>
+
+                <div class="book-card">
+                    <div class="book-cover">Hình ảnh bìa sách</div>
+                    <h3>Cơ sở Dữ liệu và Hệ quản trị MySQL</h3>
+                    <p>Tác giả: Nguyễn Văn A</p>
+                    <p>Thể loại: Công nghệ thông tin</p>
+                    <p style="color: #28a745; font-weight: bold;">Số lượng còn: 2</p>
+                    <button class="btn-borrow">Đăng ký mượn</button>
+                </div>
+
+                <div class="book-card">
+                    <div class="book-cover">Hình ảnh bìa sách</div>
+                    <h3>Phân tích Thiết kế Hệ thống Thông tin</h3>
+                    <p>Tác giả: Trần Thị B</p>
+                    <p>Thể loại: Công nghệ phần mềm</p>
+                    <p style="color: #28a745; font-weight: bold;">Số lượng còn: 7</p>
+                    <button class="btn-borrow">Đăng ký mượn</button>
+                </div>
+
+                <div class="book-card">
+                    <div class="book-cover">Hình ảnh bìa sách</div>
+                    <h3>Cấu trúc dữ liệu và Giải thuật</h3>
+                    <p>Tác giả: Lê Minh C</p>
+                    <p>Thể loại: Công nghệ thông tin</p>
+                    <p style="color: #28a745; font-weight: bold;">Số lượng còn: 12</p>
+                    <button class="btn-borrow">Đăng ký mượn</button>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <footer>
+        <p>Phát triển bởi Nhóm 10</p>
+    </footer>
+</body>
+
+</html>

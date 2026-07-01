@@ -18,7 +18,7 @@
         <div class="login-wrapper">
             <div class="login-box student-box">
                 <h2>Dành cho Sinh viên</h2>
-                <form action="login_process.php" method="POST">
+                <form action="khach.html" method="GET">
                     <input type="hidden" name="role_type" value="1">
                     <div class="input-group">
                         <label for="student_user">Mã sinh viên</label>
@@ -31,6 +31,11 @@
                     </div>
                     <button type="submit" class="btn btn-student">Đăng nhập Sinh viên</button>
                 </form>
+                <div style="text-align: center; margin-top: 15px;">
+                    <p style="font-size: 14px; color: #555;">Chưa có tài khoản?
+                        <a href="khach.html" style="color: #0056b3; text-decoration: none; font-weight: bold;">Khách</a>
+                    </p>
+                </div>
             </div>
 
             <div class="login-box admin-box">
