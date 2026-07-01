@@ -1,0 +1,179 @@
+/* Reset CSS cơ bản */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: linear-gradient(135deg, #e0eacc 0%, #f4f4f9 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* Container chính bao bọc sách */
+.book-container {
+    background-color: #ffffff;
+    max-width: 850px;
+    width: 100%;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    display: flex;
+    overflow: hidden;
+    animation: fadeIn 0.6s ease-in-out;
+}
+
+/* Phần ảnh bìa */
+.book-cover {
+    flex: 1;
+    background-color: #f0f0f0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+}
+
+.book-cover img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 5px 5px 20px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s ease;
+}
+
+.book-cover img:hover {
+    transform: scale(1.03); /* Hiệu ứng phóng to nhẹ khi di chuột */
+}
+
+/* Phần thông tin chữ */
+.book-info {
+    flex: 1.2;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.badge {
+    background-color: #ff4757;
+    color: white;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 4px 12px;
+    border-radius: 20px;
+    width: fit-content;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+}
+
+.book-title {
+    font-size: 28px;
+    color: #2f3542;
+    margin-bottom: 10px;
+    line-height: 1.2;
+}
+
+.book-author {
+    font-size: 16px;
+    color: #747d8c;
+    margin-bottom: 15px;
+}
+
+.book-author span {
+    color: #2f3542;
+    font-weight: 600;
+}
+
+.book-rating {
+    margin-bottom: 20px;
+}
+
+.stars {
+    color: #ffa502;
+    font-size: 18px;
+}
+
+.reviews {
+    font-size: 14px;
+    color: #a4b0be;
+    margin-left: 8px;
+}
+
+.book-description {
+    font-size: 15px;
+    color: #57606f;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.book-meta {
+    font-size: 14px;
+    color: #747d8c;
+    margin-bottom: 30px;
+    border-top: 1px solid #f1f2f6;
+    padding-top: 15px;
+}
+
+.book-meta p {
+    margin-bottom: 5px;
+}
+
+/* Nút bấm hành động */
+.book-actions {
+    display: flex;
+    gap: 15px;
+}
+
+.btn {
+    padding: 12px 24px;
+    font-size: 15px;
+    font-weight: 600;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.btn-primary {
+    background-color: #2ed573;
+    color: white;
+}
+
+.btn-primary:hover {
+    background-color: #26af5f;
+}
+
+.btn-secondary {
+    background-color: #f1f2f6;
+    color: #57606f;
+}
+
+.btn-secondary:hover {
+    background-color: #e4e7ed;
+}
+
+/* Hiệu ứng mượt mà khi tải trang */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Hỗ trợ hiển thị trên điện thoại (Responsive) */
+@media (max-width: 768px) {
+    .book-container {
+        flex-direction: column;
+    }
+    .book-cover {
+        padding: 30px;
+    }
+    .book-cover img {
+        max-width: 200px;
+    }
+    .book-info {
+        padding: 30px;
+    }
+}
