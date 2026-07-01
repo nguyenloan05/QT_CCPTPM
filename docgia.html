@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quản Lý Độc Giả</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="container">
+        <aside class="sidebar">
+            <div class="logo">
+                <h2>Thư Viện Hub</h2>
+            </div>
+            <nav class="menu">
+                <a href="#" class="menu-item"><span class="icon">📊</span> Tổng quan</a>
+                <a href="#" class="menu-item active"><span class="icon">👥</span> Độc giả</a>
+                <a href="#" class="menu-item"><span class="icon">📚</span> Quản lý sách</a>
+                <a href="#" class="menu-item"><span class="icon">🔄</span> Mượn & Trả</a>
+                <a href="#" class="menu-item"><span class="icon">⚙️</span> Cài đặt</a>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <header class="top-header">
+                <div class="page-title">
+                    <h1>Quản lý Độc giả</h1>
+                    <p>Xem, thêm, sửa và quản lý thông tin thành viên thư viện</p>
+                </div>
+                <div class="user-profile">
+                    <span class="user-name">Quản trị viên</span>
+                    <div class="avatar">Admin</div>
+                </div>
+            </header>
+
+            <section class="toolbar">
+                <div class="search-box">
+                    <input type="text" placeholder="Tìm kiếm theo mã, tên hoặc số điện thoại...">
+                </div>
+                <button class="btn btn-primary">+ Thêm độc giả mới</button>
+            </section>
+
+            <section class="table-container">
+                <table class="reader-table">
+                    <thead>
+                        <tr>
+                            <th>Mã ĐG</th>
+                            <th>Họ và Tên</th>
+                            <th>Ngày sinh</th>
+                            <th>Số điện thoại</th>
+                            <th>Email</th>
+                            <th>Trạng thái</th>
+                            <th>Hành động</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>DG001</strong></td>
+                            <td class="reader-name">Nguyễn Văn A</td>
+                            <td>12/05/1998</td>
+                            <td>0912345678</td>
+                            <td>vanya@gmail.com</td>
+                            <td><span class="status status-active">Hoạt động</span></td>
+                            <td>
+                                <button class="btn-action btn-edit">Sửa</button>
+                                <button class="btn-action btn-delete">Xóa</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><strong>DG002</strong></td>
+                            <td class="reader-name">Trần Thị B</td>
+                            <td>24/08/2001</td>
+                            <td>0987654321</td>
+                            <td>thib@gmail.com</td>
+                            <td><span class="status status-active">Hoạt động</span></td>
+                            <td>
+                                <button class="btn-action btn-edit">Sửa</button>
+                                <button class="btn-action btn-delete">Xóa</button>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td><strong>DG003</strong></td>
+                            <td class="reader-name">Lê Hoàng C</td>
+                            <td>03/11/1995</td>
+                            <td>0905123456</td>
+                            <td>hoangc@gmail.com</td>
+                            <td><span class="status status-locked">Bị khóa</span></td>
+                            <td>
+                                <button class="btn-action btn-edit">Sửa</button>
+                                <button class="btn-action btn-delete">Xóa</button>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+        </main>
+    </div>
+
+</body>
+</html>
